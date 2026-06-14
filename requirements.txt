@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+# for embeddings and vector store
+sentence-transformers
+faiss-cpu
+chromadb
+
+# llm-api
+langchain-groq
+python-dotenv

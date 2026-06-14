@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# data
+data/
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+
+# Vector store
+faiss_store/
+
+# AI Tool settings
+.continue/
